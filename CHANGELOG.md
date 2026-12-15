@@ -1,3 +1,6 @@
+# 0.14.1 (Dec 15, 2026)
+* Upgraded the `google` provider from 7.29.0 to 7.46.2. Ingress capabilities need 7.35.0 or later to configure post-quantum key exchange.
+
 # 0.14.0 (Oct 6, 2026)
 * Upgraded `nullstone-io/ns` provider to `~> 0.13.0`.
 * Replaced `ns_env_variables` and `ns_secret_keys` with the layered `ns_env_layout`, `ns_env_values`, and `ns_env_platform_data` data sources to aggregate environment variables and secrets.
